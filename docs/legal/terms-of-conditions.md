@@ -212,7 +212,7 @@ Aturan pengguna ini merupakan bentuk kesepakatan yang merupakan perjanjian mengi
 8. Penonaktifan, penyembunyian, atau penghapusan item sebagaimana dimaksud pada poin 6 tidak menimbulkan kewajiban bagi SIPLah Toko Ladang untuk memberikan ganti rugi kepada Penyedia.
 
 
-## LAYANAN VIRTUAL AKUN
+## KETENTUAN BIAYA VIRTUAL ACCOUNT (VA) DAN LAYANAN APLIKASI
 
 1. Setiap transaksi melalui Virtual Account (VA) dikenakan **Biaya Layanan Virtual Account (VA)** sebesar **Rp5.000,- (Lima Ribu Rupiah)** per transaksi, yang dibebankan kepada Penyedia (merchant).
 
