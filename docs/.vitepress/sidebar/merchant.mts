@@ -31,5 +31,9 @@ export const merchantGuideSidebarItem = (): DefaultTheme.SidebarItem[] => {
             text: 'Panduan Top Up Kuota TTE',
             link: '/guide/merchant/20261119-000000-panduan-topup-tte',
         },
+        {
+            text: 'Cara Mengatasi Email TTE yang Belum Masuk Setelah Pengajuan',
+            link: '/guide/merchant/20261201-000000-cara-mengatasi-email-tte-yang-belum-masuk-setelah-pengajuan',
+        },
     ]
 }
