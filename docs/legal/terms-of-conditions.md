@@ -193,21 +193,41 @@ Aturan pengguna ini merupakan bentuk kesepakatan yang merupakan perjanjian mengi
 
 ## VERIFIKASI BARANG DAN JASA
 
-**Ketentuan Verifikasi Barang/Jasa Siplah Toko Ladang:**
+**Ketentuan Verifikasi Barang/Jasa SIPLah Toko Ladang:**
 
-1. Verifikasi Barang dan/atau Jasa dilakukan pada tingkat kategori, bukan pada tingkat spesifikasi produk secara individual.
+1. **SIPLah Toko Ladang tidak melakukan verifikasi, validasi, pengujian, penilaian, maupun kurasi** atas Barang dan/atau Jasa yang diunggah oleh Penyedia, baik pada tingkat item, spesifikasi teknis, mutu, kewajaran harga, kelengkapan deskripsi, gambar, maupun kesesuaian kategori.
 
-2. Produk yang diunggah oleh Penyedia akan langsung dapat diakses oleh pengguna (Satuan Pendidikan dan Penyedia) melalui platform SIPLah Toko Ladang.
+2. Verifikasi oleh SIPLah Toko Ladang hanya dilakukan terhadap **akun/toko Penyedia** sebagaimana diatur dalam [Ketentuan Pendaftaran dan Verifikasi Penyedia](#ketentuan-pendaftaran-dan-verifikasi-penyedia), serta terhadap **transaksi dan pembayaran**. Verifikasi tersebut tidak berlaku dan tidak dapat ditafsirkan sebagai verifikasi atas Barang dan/atau Jasa.
 
-3. Proses verifikasi dilakukan secara bertahap oleh SIPLah Toko Ladang. Apabila ditemukan ketidaksesuaian terhadap ketentuan yang berlaku, maka item Barang dan/atau Jasa tersebut akan dikenakan tindakan suspend atau penonaktifan sementara.
+3. Barang dan/atau Jasa yang diunggah oleh Penyedia **langsung tayang dan dapat diakses** oleh Pengguna (Satuan Pendidikan dan Penyedia) melalui SIPLah Toko Ladang, **tanpa proses peninjauan atau persetujuan awal** dari SIPLah Toko Ladang.
 
-4. Untuk Barang dan/atau Jasa dengan nilai harga di atas Rp50.000.000,- (Lima Puluh Juta Rupiah), akan dilakukan verifikasi tambahan untuk memastikan kewajaran harga sesuai batas normal yang ditetapkan.
+4. Dengan mengunggah Barang dan/atau Jasa, Penyedia menyatakan dan menjamin bahwa Barang dan/atau Jasa tersebut: (a) ditempatkan pada kategori yang benar; (b) memenuhi ketentuan peraturan perundang-undangan, termasuk standar mutu, izin edar, dan/atau sertifikasi yang disyaratkan; (c) memiliki deskripsi, spesifikasi, gambar, dan harga yang benar, akurat, mutakhir, serta tidak menyesatkan; dan (d) tidak melanggar hak pihak ketiga. Seluruh akibat hukum atas ketidaksesuaian menjadi tanggung jawab penuh Penyedia, dan Penyedia membebaskan SIPLah Toko Ladang dari segala tuntutan yang timbul karenanya.
+
+5. SIPLah Toko Ladang berhak sewaktu-waktu melakukan **pemantauan, peninjauan, dan/atau pemeriksaan kepatuhan** atas Barang dan/atau Jasa yang telah tayang, baik secara acak, per kategori, maupun berdasarkan laporan/pengaduan Pengguna.
+
+6. Apabila ditemukan ketidaksesuaian terhadap ketentuan yang berlaku, SIPLah Toko Ladang berhak **tanpa pemberitahuan terlebih dahulu** melakukan: penonaktifan sementara (suspend) atas item, penghapusan atau penyembunyian item, pembatasan kategori, permintaan perbaikan data oleh Penyedia, hingga penangguhan atau penghentian akun toko.
+
+7. Tindakan sebagaimana dimaksud pada poin 6 merupakan **kewenangan pengawasan dan penegakan kepatuhan**, bukan bentuk verifikasi, persetujuan, maupun jaminan atas Barang dan/atau Jasa, dan tidak menghapus tanggung jawab Penyedia atas item yang telah tayang maupun yang telah ditransaksikan.
+
+8. Penonaktifan, penyembunyian, atau penghapusan item sebagaimana dimaksud pada poin 6 tidak menimbulkan kewajiban bagi SIPLah Toko Ladang untuk memberikan ganti rugi kepada Penyedia.
+
 
 ## LAYANAN VIRTUAL AKUN
 
-1. Seluruh layanan Virtual Account (VA) dikenakan biaya layanan sebesar Rp5.000,- (Lima Ribu Rupiah) yang dibebankan kepada Penyedia (merchant).
+1. Setiap transaksi melalui Virtual Account (VA) dikenakan **Biaya Layanan Virtual Account (VA)** sebesar **Rp5.000,- (Lima Ribu Rupiah)** per transaksi, yang dibebankan kepada Penyedia (merchant).
 
-2. Selain biaya sebagaimana dimaksud pada poin 1, akan dikenakan biaya administrasi tambahan apabila terjadi perbedaan bank antara rekening penampung SIPLah Toko Ladang dan rekening milik Penyedia (merchant).
+2. Nilai transaksi paling rendah adalah **Rp20.000,- (Dua Puluh Ribu Rupiah)**.
+
+3. Apabila terdapat perbedaan bank antara rekening penampung SIPLah Toko Ladang dan rekening milik Penyedia (merchant), dikenakan **Biaya Transfer Antarbank** melalui kanal BI Fast dan/atau transfer online. Biaya Transfer Antarbank untuk sementara ditetapkan sebesar **Rp5.000,- (Lima Ribu Rupiah)** per transaksi dan **bukan merupakan bagian dari Biaya Layanan Aplikasi** sebagaimana dimaksud pada poin 4.
+
+4. Selain Biaya Layanan Virtual Account (VA) sebagaimana dimaksud pada poin 1 dan Biaya Transfer Antarbank sebagaimana dimaksud pada poin 3, setiap transaksi dikenakan **Biaya Layanan Aplikasi** yang dihitung secara **persentase flat bertingkat (flat tiering)** berdasarkan nilai transaksi, tanpa membedakan bank rekening penampung maupun rekening Penyedia (merchant), dengan ketentuan sebagai berikut:
+   - **(a) Nilai transaksi Rp20.000,- s.d. Rp10.000.000,-**: **0,4%** (nol koma empat persen);
+   - **(b) Nilai transaksi di atas Rp10.000.000,- s.d. Rp50.000.000,-**: **0,3%** (nol koma tiga persen);
+   - **(c) Nilai transaksi di atas Rp50.000.000,-**: **0,2%** (nol koma dua persen).
+
+5. Biaya Layanan Aplikasi dihitung berdasarkan nilai transaksi dan **dipotong secara otomatis** pada saat penerusan dana (settlement) ke rekening Penyedia (merchant), serta tercantum pada rincian transaksi Penyedia.
+
+6. Biaya Layanan Virtual Account (VA), Biaya Transfer Antarbank, dan Biaya Layanan Aplikasi merupakan **komponen biaya yang terpisah** dan dapat dikenakan secara bersamaan dalam satu transaksi.
 
 ## NOTIFIKASI WHATSAPP
 
