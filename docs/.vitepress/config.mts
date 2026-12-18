@@ -96,6 +96,12 @@ export default defineConfig({
                         {
                             text: 'Tolak Rampung Pesanan',
                             link: '/guide/satdik/20261216-153815-tolak-rampung',
+                        
+                        },
+                        {
+                            text: 'Panduan Membuat Pesanan',
+                            link: '/guide/satdik/20261218-000000-panduan-membuat-pesanan',
+                        
                         },
                     ],
                 },
