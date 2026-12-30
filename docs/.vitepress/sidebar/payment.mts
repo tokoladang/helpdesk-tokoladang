@@ -42,5 +42,9 @@ export const paymentGuideSidebarItem = (): DefaultTheme.SidebarItem[] => {
             text: 'VA Bank Kalbar',
             link: '/guide/payment/20261120-000000-pembayaran-va-kalbar',
         },
+         {
+            text: 'VA Bank Djakarta',
+            link: '/guide/payment/20261230-000000-pembayaran-snap-dki',
+        },
     ]
 }
